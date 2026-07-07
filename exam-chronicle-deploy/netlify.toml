@@ -1,0 +1,8 @@
+# This is a pre-built static site (a React PWA that loads its dependencies
+# from a CDN at runtime). There is no package.json and no build step, so the
+# UI-configured `npm run build` command fails with ENOENT. These settings
+# override the UI configuration: no build command is run, and the site files
+# in this directory are published directly.
+[build]
+  command = "echo 'No build step required — publishing static files as-is.'"
+  publish = "."
