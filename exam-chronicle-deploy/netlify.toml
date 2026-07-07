@@ -1,0 +1,7 @@
+[build]
+  # This is a static site (React loaded via ESM/CDN) with no bundling step,
+  # so there is no package.json and nothing to compile. Override the build
+  # command that was configured in the Netlify UI with a no-op and publish
+  # the site files directly.
+  command = "echo 'No build step required for static site'"
+  publish = "."
