@@ -1,0 +1,7 @@
+[build]
+  # This is a pre-built static site (no bundler, no package.json).
+  # React and Tailwind are loaded from CDNs and the app uses native ES modules,
+  # so there is nothing to compile — skip the build step entirely.
+  command = "echo 'No build step required — serving static files as-is'"
+  # Publish the base directory itself, where index.html lives.
+  publish = "."
