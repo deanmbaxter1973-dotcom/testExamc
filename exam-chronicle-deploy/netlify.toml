@@ -1,0 +1,10 @@
+# This is a fully pre-built static site (React + PWA served via CDN modules),
+# so there is nothing to compile. These settings override the Netlify UI
+# configuration that ran `npm run build`, which failed because the project has
+# no package.json.
+[build]
+  # The base directory is already `exam-chronicle-deploy`, so publish the
+  # static assets that live alongside this file.
+  publish = "."
+  # No build step is required for these pre-bundled assets.
+  command = "echo 'No build step required — serving pre-built static assets.'"
